@@ -21,6 +21,7 @@ public class PixelBuster : ModuleRules
 			"GameplayStateTreeModule",
 			"Niagara",
 			"UMG",
+			"EnhancedInput",
 			"Slate"
 		});
 
