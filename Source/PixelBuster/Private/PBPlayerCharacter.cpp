@@ -16,6 +16,8 @@ void APBPlayerCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputC
 
     PlayerInputComponent->BindAxis("MoveForward", this, &APBPlayerCharacter::MoveForward);
     PlayerInputComponent->BindAxis("MoveRight", this, &APBPlayerCharacter::MoveRight);
+    PlayerInputComponent->BindAction("AttackLight", IE_Pressed, this, &APBPlayerCharacter::AttackLight);
+    PlayerInputComponent->BindAction("AttackHeavy", IE_Pressed, this, &APBPlayerCharacter::AttackHeavy);
 }
 
 void APBPlayerCharacter::MoveForward(float Value)
@@ -40,4 +42,14 @@ void APBPlayerCharacter::MoveRight(float Value)
         const FVector Direction = FRotationMatrix(YawRotation).GetUnitAxis(EAxis::Y);
         AddMovementInput(Direction, Value);
     }
+}
+
+void APBPlayerCharacter::AttackLight()
+{
+    UE_LOG(LogTemp, Warning, TEXT("Light Attack!"));
+}
+
+void APBPlayerCharacter::AttackHeavy()
+{
+    UE_LOG(LogTemp, Warning, TEXT("Heavy Attack!"));
 }
