@@ -1,0 +1,194 @@
+[
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\PixelBuster.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\PixelBusterCharacter.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\PixelBusterGameMode.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\PixelBusterPlayerController.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_Strategy\\EnvQueryContext_MoveGoal.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_Strategy\\StrategyGameMode.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_Strategy\\StrategyPawn.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_Strategy\\StrategyPlayerController.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_Strategy\\StrategyUnit.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_Strategy\\UI\\StrategyHUD.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_Strategy\\UI\\StrategyTouchControls.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_Strategy\\UI\\StrategyUI.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\AI\\TwinStickAIController.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\AI\\TwinStickNPC.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\AI\\TwinStickNPCDestruction.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\AI\\TwinStickSpawner.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\AI\\TwinStickStateTreeUtility.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\Gameplay\\TwinStickAoEAttack.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\Gameplay\\TwinStickPickup.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\Gameplay\\TwinStickProjectile.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\TwinStickCharacter.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\TwinStickGameMode.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\TwinStickPlayerController.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	},
+	{
+		"file": "D:\\PixelBuster\\PixelBuster\\Source\\PixelBuster\\Variant_TwinStick\\UI\\TwinStickUI.cpp",
+		"arguments": [
+			"D:\\visual studio\\cashe\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\PixelBuster\\PixelBuster\\.vscode\\compileCommands_Default\\PixelBuster.0.rsp"
+		],
+		"directory": "D:\\UnrealEngine\\UE_5.9\\Engine\\Source"
+	}
+]
