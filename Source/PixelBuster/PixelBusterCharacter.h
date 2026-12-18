@@ -1,6 +1,3 @@
-// Copyright Epic Games, Inc. All Rights Reserved.
-// Use of this file is governed by the Unreal Engine End User License Agreement in LICENSE.txt (https://www.unrealengine.com/eula), unless a custom license from Epic governs your use.
-
 #pragma once
 
 #include "CoreMinimal.h"
@@ -12,48 +9,30 @@ class USpringArmComponent;
 class UInputAction;
 class UInputMappingContext;
 
-/**
- *  A controllable top-down perspective character
- */
-UCLASS(abstract)
-class APixelBusterCharacter : public ACharacter
+UCLASS()
+class PIXELBUSTER_API APixelBusterCharacter : public ACharacter
 {
-	GENERATED_BODY()
-
-private:
-
-	/** Top down camera */
-	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta = (AllowPrivateAccess = "true"))
-	TObjectPtr<UCameraComponent> TopDownCameraComponent;
-
-	/** Camera boom positioning the camera above the character */
-	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta = (AllowPrivateAccess = "true"))
-	TObjectPtr<USpringArmComponent> CameraBoom;
-
+    GENERATED_BODY()
 
 public:
+    APixelBusterCharacter();
 
-	/** Constructor */
-	APixelBusterCharacter();
+    virtual void BeginPlay() override;
+    virtual void Tick(float DeltaSeconds) override;
+    virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
 
-	/** Initialization */
-	virtual void BeginPlay() override;
+    void AttackLight();
 
-	/** Update */
-	virtual void Tick(float DeltaSeconds) override;
+protected:
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Camera")
+    TObjectPtr<USpringArmComponent> CameraBoom;
 
-	/** Returns the camera component **/
-	UCameraComponent* GetTopDownCameraComponent() const { return TopDownCameraComponent.Get(); }
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Camera")
+    TObjectPtr<UCameraComponent> TopDownCameraComponent;
 
-	/** Returns the Camera Boom component **/
-	USpringArmComponent* GetCameraBoom() const { return CameraBoom.Get(); }
+    UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Input")
+    TObjectPtr<UInputMappingContext> DefaultMappingContext;
 
-	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Input")
-	TObjectPtr<UInputMappingContext> DefaultMappingContext;
-
-	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Input")
-	TObjectPtr<UInputAction> AttackLightAction;
-
-
+    UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Input")
+    TObjectPtr<UInputAction> AttackLightAction;
 };
-
