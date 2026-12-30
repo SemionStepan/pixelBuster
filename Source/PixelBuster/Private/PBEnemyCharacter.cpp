@@ -18,6 +18,38 @@ void APBEnemyCharacter::BeginPlay()
     Super::BeginPlay();
 
     PlayerPawn = UGameplayStatics::GetPlayerPawn(this, 0);
+
+    if (!PlayerPawn)
+    {
+        UE_LOG(LogTemp, Error, TEXT("ENEMY: PlayerPawn NOT FOUND"));
+        return;
+    }
+
+    UE_LOG(
+        LogTemp,
+        Warning,
+        TEXT("ENEMY: Player found: %s, Class: %s"),
+        *PlayerPawn->GetName(),
+        *PlayerPawn->GetClass()->GetName()
+    );
+
+    UPBHealthComponent* PlayerHealth =
+        PlayerPawn->FindComponentByClass<UPBHealthComponent>();
+
+    if (PlayerHealth)
+    {
+        UE_LOG(
+            LogTemp,
+            Warning,
+            TEXT("ENEMY: Player HealthComponent FOUND. Health: %.1f / %.1f"),
+            PlayerHealth->CurrentHealth,
+            PlayerHealth->MaxHealth
+        );
+    }
+    else
+    {
+        UE_LOG(LogTemp, Error, TEXT("ENEMY: Player HealthComponent NOT FOUND"));
+    }
 }
 
 void APBEnemyCharacter::Tick(float DeltaTime)
@@ -45,7 +77,27 @@ void APBEnemyCharacter::Tick(float DeltaTime)
 
             if (PlayerHealth && !PlayerHealth->IsDead())
             {
+                UE_LOG(
+                    LogTemp,
+                    Warning,
+                    TEXT("ENEMY ATTACK: Distance %.1f, Damage %.1f, Health before %.1f"),
+                    Distance,
+                    AttackDamage,
+                    PlayerHealth->CurrentHealth
+                );
+
                 PlayerHealth->ApplyDamage(AttackDamage);
+
+                UE_LOG(
+                    LogTemp,
+                    Warning,
+                    TEXT("ENEMY ATTACK: Player health after %.1f"),
+                    PlayerHealth->CurrentHealth
+                );
+            }
+            else
+            {
+                UE_LOG(LogTemp, Error, TEXT("ENEMY ATTACK: Player health component missing or player dead"));
             }
 
             NextAttackTime = CurrentTime + FMath::Max(AttackInterval, 0.01f);
