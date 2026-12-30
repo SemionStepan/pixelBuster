@@ -32,6 +32,28 @@ void APBEnemyCharacter::Tick(float DeltaTime)
     FVector Direction = PlayerPawn->GetActorLocation() - GetActorLocation();
     Direction.Z = 0.0f;
 
+    const float Distance = Direction.Size();
+
+    if (Distance <= AttackRange)
+    {
+        const float CurrentTime = GetWorld()->GetTimeSeconds();
+
+        if (CurrentTime >= NextAttackTime)
+        {
+            UPBHealthComponent* PlayerHealth =
+                PlayerPawn->FindComponentByClass<UPBHealthComponent>();
+
+            if (PlayerHealth && !PlayerHealth->IsDead())
+            {
+                PlayerHealth->ApplyDamage(AttackDamage);
+            }
+
+            NextAttackTime = CurrentTime + FMath::Max(AttackInterval, 0.01f);
+        }
+
+        return;
+    }
+
     if (!Direction.IsNearlyZero())
     {
         Direction.Normalize();
