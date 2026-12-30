@@ -1,6 +1,6 @@
-
 #include "PBPlayerCharacter.h"
 
+#include "PBHealthComponent.h"
 #include "GameFramework/Controller.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "Components/InputComponent.h"
@@ -8,6 +8,8 @@
 APBPlayerCharacter::APBPlayerCharacter()
 {
     GetCharacterMovement()->MaxWalkSpeed = 500.0f;
+
+    HealthComponent = CreateDefaultSubobject<UPBHealthComponent>(TEXT("HealthComponent"));
 }
 
 void APBPlayerCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
